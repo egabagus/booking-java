@@ -1,0 +1,58 @@
+
++================================================+
+|              STRUK PEMBAYARAN                  |
+|          Restoran Nusantara Jaya               |
+|       Jl. Sudirman No. 45, Bandung             |
++================================================+
+| ITEM PESANAN                                   |
++------------------------------------------------+
+  Nasi Padang           
+    3 x Rp 25.000     = Rp 75.000
+  Mie Goreng            
+    1 x Rp 18.000     = Rp 18.000
+  Air Mineral           
+    1 x Rp 5.000      = Rp 5.000
++------------------------------------------------+
+  Subtotal                    : Rp 98.000
+  ------------------------------------------------
+  ** Diskon Member (10%)
+  Potongan Diskon             : Rp 9.800
+  ------------------------------------------------
+  Subtotal Setelah Diskon     : Rp 88.200
+  Pajak (10%)                 : Rp 8.820
+  Biaya Layanan               : Rp 20.000
++================================================+
+  TOTAL PEMBAYARAN            : Rp 117.020
++================================================+
+    Terima kasih telah makan di tempat kami!
+              Selamat menikmati!
++================================================+
+
+
++================================================+
+|              STRUK PEMBAYARAN                  |
+|          Restoran Nusantara Jaya               |
+|       Jl. Sudirman No. 45, Bandung             |
++================================================+
+| ITEM PESANAN                                   |
++------------------------------------------------+
+  Nasi Padang           
+    3 x Rp 25.000     = Rp 75.000
+  Es Teh Manis          
+    10 x Rp 8.000      = Rp 80.000
++------------------------------------------------+
+  Subtotal                    : Rp 155.000
+  ------------------------------------------------
+  ** Diskon Akhir Pekan (15%)
+  Potongan Diskon             : Rp 23.250
+  ------------------------------------------------
+  Subtotal Setelah Diskon     : Rp 131.750
+  Pajak (10%)                 : Rp 13.175
+  Biaya Layanan               : Rp 20.000
++================================================+
+  TOTAL PEMBAYARAN            : Rp 164.925
++================================================+
+    Terima kasih telah makan di tempat kami!
+              Selamat menikmati!
++================================================+
+
